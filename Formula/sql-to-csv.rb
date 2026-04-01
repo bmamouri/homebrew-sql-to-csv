@@ -7,20 +7,20 @@ class SqlToCsv < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/bmamouri/sql-to-csv/releases/download/v#{version}/sql-to-csv-aarch64-apple-darwin.tar.gz"
-      sha256 "SHA256_ARM64_PLACEHOLDER"
+      sha256 "99dd911ba240734fabfbf7f4160374fad632da1416194fbec3ba6246b5b8117e"
     else
       url "https://github.com/bmamouri/sql-to-csv/releases/download/v#{version}/sql-to-csv-x86_64-apple-darwin.tar.gz"
-      sha256 "SHA256_X86_64_PLACEHOLDER"
+      sha256 "e84ec7c65973db7e7324bb8fc423a32a9cc3276105ffb2eb68e20a61de1b25bd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/bmamouri/sql-to-csv/releases/download/v#{version}/sql-to-csv-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "SHA256_LINUX_ARM64_PLACEHOLDER"
+      sha256 "7a9c4fe35614a60b5eb3b79a7fe36fe8b59c70242043b9c66444ac62f48a469c"
     else
       url "https://github.com/bmamouri/sql-to-csv/releases/download/v#{version}/sql-to-csv-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "SHA256_LINUX_X86_64_PLACEHOLDER"
+      sha256 "77cf918a239e7f1704f4c69752869b35b36a65e9d4054ed7cfe5aa7bb119bf9c"
     end
   end
 
